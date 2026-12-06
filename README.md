@@ -117,3 +117,6 @@ for an ATmega2560 with `./build.sh` (`-s` for SimulIDE). They use TestTool and
 BareMetalHAL, found under `~/Arduino/libraries` unless `TESTTOOL_SRC` or
 `BAREMETALHAL_SRC` points elsewhere. Load the `.sim.hex` into the Mega in
 [test/AD75019Test.sim2](test/AD75019Test.sim2) to run them.
+
+The Arduino-core tests are in [test/test-suite](test/test-suite), built with
+`./build.sh -s` for the same circuit.
